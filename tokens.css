@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Aether One — 3-Layer Design Token Architecture
+   Soft Acoustic Typography: Libre Baskerville (400) + Lato
+   3 Persistent Themes: alabaster (default), walnut, obsidian
+   ========================================================================== */
+
+:root,
+[data-theme="alabaster"] {
+  --bg: #f6f4ef;
+  --bg-subtle: #ece8df;
+  --surface: #ffffff;
+  --surface-elevated: #fbfaf7;
+  --fg: #242321;
+  --fg-soft: #52504b;
+  --fg-muted: #726f68;
+  --border: rgba(36, 35, 33, 0.11);
+  --border-strong: rgba(36, 35, 33, 0.21);
+
+  --accent: #8c6d4f;
+  --accent-hover: #75593f;
+  --accent-soft: rgba(140, 109, 79, 0.12);
+  --accent-fg: #ffffff;
+  --danger: #b24c3e;
+  --success: #3e6b54;
+
+  --font-display: 'Libre Baskerville', 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Lato', 'Open Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-stage: 32px;
+  --radius-card: 24px;
+  --radius-inner: 16px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 14px 36px -14px rgba(36, 35, 33, 0.08), 0 2px 6px rgba(36, 35, 33, 0.04);
+  --shadow-lift: 0 22px 48px -18px rgba(36, 35, 33, 0.14), 0 4px 12px rgba(36, 35, 33, 0.05);
+
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-med: 380ms;
+  --dur-slow: 640ms;
+  --bar-bg: rgba(246, 244, 239, 0.92);
+}
+
+[data-theme="walnut"] {
+  --bg: #f3ede4;
+  --bg-subtle: #e7ded2;
+  --surface: #fcf9f4;
+  --surface-elevated: #f8f3eb;
+  --fg: #2a211b;
+  --fg-soft: #5a4b41;
+  --fg-muted: #78685c;
+  --border: rgba(42, 33, 27, 0.12);
+  --border-strong: rgba(42, 33, 27, 0.22);
+
+  --accent: #9e5840;
+  --accent-hover: #854832;
+  --accent-soft: rgba(158, 88, 64, 0.12);
+  --accent-fg: #ffffff;
+  --danger: #b4473a;
+  --success: #3e6c52;
+
+  --shadow-soft: 0 14px 36px -14px rgba(42, 33, 27, 0.09), 0 2px 6px rgba(42, 33, 27, 0.04);
+  --shadow-lift: 0 22px 48px -18px rgba(42, 33, 27, 0.15), 0 4px 12px rgba(42, 33, 27, 0.06);
+  --bar-bg: rgba(243, 237, 228, 0.92);
+}
+
+[data-theme="obsidian"] {
+  --bg: #151618;
+  --bg-subtle: #1c1e21;
+  --surface: #222529;
+  --surface-elevated: #282c31;
+  --fg: #eceae4;
+  --fg-soft: #c4c1b8;
+  --fg-muted: #97958e;
+  --border: rgba(236, 234, 228, 0.12);
+  --border-strong: rgba(236, 234, 228, 0.24);
+
+  --accent: #d2b184;
+  --accent-hover: #dfbf93;
+  --accent-soft: rgba(210, 177, 132, 0.15);
+  --accent-fg: #161718;
+  --danger: #e28476;
+  --success: #79b896;
+
+  --shadow-soft: 0 18px 40px -14px rgba(0, 0, 0, 0.45);
+  --shadow-lift: 0 26px 52px -16px rgba(0, 0, 0, 0.58);
+  --bar-bg: rgba(21, 22, 24, 0.92);
+}
